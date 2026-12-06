@@ -1,7 +1,7 @@
 [project]
 name = "oea-practica2"
 version = "0.1.0"
-description = "Add your description here"
+description = "Práctica 2 de Optimización Exacta y Aproximada (UPM)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -12,7 +12,6 @@ dependencies = [
     "plotly>=7.1.0",
     "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
-    "seaborn>=0.13.2",
 ]
 
 [dependency-groups]
